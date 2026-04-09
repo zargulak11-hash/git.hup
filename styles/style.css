@@ -170,6 +170,12 @@ body {
     justify-content: space-around;
     align-items: center;
 }
+.mheader1 {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
 
 .divright1 {
     display: flex;
@@ -184,8 +190,33 @@ body {
 .lorem2 {
     width: 560px;
 }
-
+.header2{
+    margin-top: 100px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #88C9FD80;
+}
+.raqam{
+    text-align: center;
+    font-weight: 600;
+    font-size: 40px;
+    color: #424242;
+}
+.years{
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+    color: #424242;
+}
 @media(max-width:510px) {
+    .header2{
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
     .divright1 {
     display: flex;
     flex-direction: column;
@@ -203,7 +234,13 @@ body {
         width: 330px;
         margin-bottom: 20px;
     }
-
+    .mheader1 {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-around;
+    align-items: center;
+}
     .header1 {
         margin-top: 50px;
         display: flex;
