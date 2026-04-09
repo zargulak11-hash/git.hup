@@ -1,0 +1,157 @@
+* {
+    margin: 0px;
+}
+
+body {
+    font-family: sans-serif;
+}
+.header{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 700px;
+}
+.divleft {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.divleft_d {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.Sign {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.btn {
+    width: 165px;
+    height: 45px;
+    background-color: #262626;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+
+.divright {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.the{
+    margin: auto;
+    margin-top: 250px;
+    margin-bottom: 20px;
+    width: 900px;
+    text-align: center;
+    font-size: 80px;
+    font-weight: 600;
+}
+.Lorem{
+    margin: auto;
+    width: 580px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 17px;
+    color: #292929;
+}
+.btns{
+    margin-top: 70px;
+   padding-bottom: 80px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.btn1 {
+    width: 209px;
+    height: 58px;
+    background-color: #262626;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+.btn2 {
+    width: 209px;
+    height: 58px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.img1{
+    display: none;
+}
+@media(max-width:510px){
+    .btns{
+        padding-bottom: 50px;
+    }
+    .btn1 {
+    width: 121px;
+    height: 33px;
+    background-color: #262626;
+    border: none;
+    font-size: 10px;
+    font-weight: 500;
+    color: white;
+}
+.btn2 {
+    width: 121px;
+    height: 33px;
+    background-color: #ffffff;
+    border: 1.16px solid #000000;
+    font-size: 10px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+    .Lorem{
+    margin: auto;
+    width: 350px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 12px;
+    color: #292929;
+    }
+    .img{
+        display: block;
+    }
+    .divleft{
+         padding: 20px;
+        padding-top: 0px;
+        width: 100%;
+        justify-content: space-between;
+        
+    }
+    .divleft_d{
+        display: none;
+    }
+    .divright{
+        display: none;
+    }
+    .img1{
+        display: block;
+    }
+    .the{
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    width: 350px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+}
+}
