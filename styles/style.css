@@ -233,6 +233,46 @@ body {
     font-weight: 400;
     width: 650px;
 }
+.header4{
+    margin-top: 70px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    width: 100%;
+    background-color: #E2BAA4;
+}
+.gei{
+    margin: auto;
+    margin-bottom: 50px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 300px;
+    font-size: 30px;
+    font-weight: 600;
+}
+.kartas{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.karta{
+    padding: 25px;
+    width: 380px;
+    height: 190px;
+    border-radius: 12px;
+    background-color: white;
+}
+.lor{
+    width: 360px;
+    font-weight: 500;
+    font-size: 17.28px;
+    color: #292929;
+}
+.down{
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
 
 @media(max-width:510px) {
     .divh3{
