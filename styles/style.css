@@ -47,7 +47,57 @@ body {
     align-items: center;
     gap: 50px;
 }
+.icon1{
+    position: absolute;
+    top: 200px;
+    margin-left: 300px;
+}
+.icon2{
+    position: absolute;
+    top: 350px;
+    margin-left: 450px;
+}
+.icon3{
+    position: absolute;
+    top: 450px;
+    margin-left: 1300px;
+}
+.icon4{
+    position: absolute;
+    top: 450px;
+    margin-left: 400px;
+}
+.icon5{
+    position: absolute;
+    top: 500px;
+    margin-left: 550px;
+}
+.icon6{
+    position: absolute;
+    top: 450px;
+    margin-left: 1500px;
+}
+.icon7{
+    position: absolute;
+    top: 620px;
+    margin-left: 470px;
+}
+.icon8{
+    position: absolute;
+    top: 650px;
+    margin-left: 1500px;
+}
+.icon9{
+    position: absolute;
+    top: 330px;
+    margin-left: 1500px;
+}
+.icon10{
+    position: absolute;
+    top: 300px;
+    margin-left: 1370px;
 
+}
 .the {
     margin: auto;
     margin-top: 250px;
@@ -233,14 +283,16 @@ body {
     font-weight: 400;
     width: 650px;
 }
-.header4{
+
+.header4 {
     margin-top: 70px;
     padding-top: 50px;
     padding-bottom: 50px;
     width: 100%;
     background-color: #E2BAA4;
 }
-.gei{
+
+.gei {
     margin: auto;
     margin-bottom: 50px;
     text-align: center;
@@ -249,31 +301,36 @@ body {
     font-size: 30px;
     font-weight: 600;
 }
-.kartas{
+
+.kartas {
     display: flex;
     justify-content: center;
     gap: 15px;
 }
-.karta{
+
+.karta {
     padding: 25px;
     width: 380px;
     height: 190px;
     border-radius: 12px;
     background-color: white;
 }
-.lor{
+
+.lor {
     width: 360px;
     font-weight: 500;
     font-size: 17.28px;
     color: #292929;
 }
-.down{
+
+.down {
     margin-top: 35px;
     display: flex;
     align-items: center;
     gap: 25px;
 }
-.header5{
+
+.header5 {
     margin: auto;
     margin-top: 70px;
     width: 1020px;
@@ -281,16 +338,18 @@ body {
     border-radius: 12px;
     background-color: #88C9FD;
 }
-.want{
+
+.want {
     margin: auto;
-   padding-top: 60px;
-   padding-bottom: 60px;
-   text-align: center;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
     width: 380px;
     font-size: 40px;
     font-weight: 600;
 }
-.btn3{
+
+.btn3 {
     margin-left: 425px;
     width: 170px;
     height: 58px;
@@ -298,81 +357,199 @@ body {
     border: none;
     font-weight: 500;
     font-size: 16px;
-    color: white ;
+    color: white;
 }
-.img4{
+
+.img4 {
     position: absolute;
     top: 3960px;
     left: 380px;
 }
-.img5{
+
+.img5 {
     position: absolute;
     top: 4020px;
     left: 1100px;
 }
+
+.cont {
+    margin-top: 120px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.qismi1 {
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+}
+.qismi2 {
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+}
+.qismi3 {
+    display: flex;
+    flex-direction: column;
+    margin-right: 80px;
+    row-gap: 20px;
+}
+
+.dolor {
+    width: 359px;
+    font-weight: 500;
+    font-size: 15px;
+    color: #292929;
+}
+
+.emsub {
+    padding: 10px;
+    width: 333px;
+    height: 28px;
+    border: 1px solid black;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn4 {
+    width: 115px;
+    height: 43px;
+    border-radius: 12px;
+    background-color: #88C9FD;
+    color: #292929;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+}
+
+.img6 {
+    width: 132px;
+    height: 24px;
+}
+
+input {
+    width: 180px;
+    height: 0px;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+}
+.ggg{
+    display: none;
+}
 @media(max-width:510px) {
-    .img4{
+    .icons{
+        display: none;
+    }
+    .qismi3{
+        margin-top: 40px;
+    }
+    .mqismi2 {
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px;
+}
+    .ggg{
+        margin-top: 40px;
+        display: flex;
+        gap: 70px;
+    }
+    .qismi2{
+        display: none;
+    }
+    .cont {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .img4 {
         width: 130px;
         position: absolute;
         top: 5450px;
         left: -60px;
     }
-    .btn3{
+
+    .btn3 {
         margin: auto;
         margin-left: 130px;
         width: 125px;
         height: 42px;
-        
+
     }
-    .want{
+
+    .want {
         padding-top: 40px;
         padding-bottom: 40px;
         width: 280px;
         font-size: 29px;
     }
-    .header5{
+
+    .header5 {
         margin-top: 30px;
         width: 100%;
         border-radius: 0px;
         height: 230px;
     }
-    .img5{
+
+    .img5 {
         display: none;
     }
-    .down{
+
+    .down {
         margin-top: 20px;
     }
-    .karta{
+
+    .karta {
         margin: auto;
-    padding: 20px;
-    width: 310px;
-    height: 160px;
-    border-radius: 12px;
-    background-color: white;
-}
-    .lor{
-    width: 300px;
-    font-weight: 500;
-    font-size: 13.28px;
+        padding: 20px;
+        width: 310px;
+        height: 160px;
+        border-radius: 12px;
+        background-color: white;
     }
-    .kartas{
+
+    .lor {
+        width: 300px;
+        font-weight: 500;
+        font-size: 13.28px;
+    }
+
+    .kartas {
         display: flex;
         flex-direction: column;
     }
-    .divh3{
+
+    .divh3 {
         width: 355px;
         font-size: 18px;
     }
-    .header3{
+
+    .header3 {
         margin-top: 50px;
         width: 100%;
         display: flex;
         row-gap: 50px;
     }
-    .txt3{
+
+    .txt3 {
         width: 350px;
         font-size: 15px;
     }
+
     .header2 {
         margin-top: 30px;
         display: flex;
